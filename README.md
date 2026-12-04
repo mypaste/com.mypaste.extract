@@ -28,6 +28,12 @@ cd src && CGO_ENABLED=0 go build -trimpath ./cmd/mypaste-extract
 
 The released archive carries the `extract` binary beside the manifest (darwin arm64) plus the page.
 
+## 致谢
+
+本扩展没有引入第三方代码，实现由本项目自己完成；解析规则由本项目自己维护。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
